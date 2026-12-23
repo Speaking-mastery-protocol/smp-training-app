@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaking Mastery Protocol</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="gear" class="overlay" hidden>
+  <svg class="gear" viewBox="0 0 24 24" fill="none" stroke="#D4AF61" stroke-width="2" stroke-linecap="round">
+    <circle cx="12" cy="12" r="3"/>
+    <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>
+  </svg>
+</div>
+<div id="restricted" class="overlay" hidden>
+  <div class="popup">
+    <h2>Access Restricted</h2>
+    <p class="muted">Your account does not have access to this app. Ask your administrator.</p>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+<div id="app" class="wrap"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
